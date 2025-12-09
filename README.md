@@ -18,7 +18,7 @@ O projeto foi construído utilizando **NestJS**, tirando proveito de sua arquite
 * **[NestJS](https://nestjs.com/):** Framework Node.js progressivo para construção de aplicações server-side eficientes.
 * **TypeScript:** Superset do JavaScript que adiciona tipagem estática.
 * **MySQL:** Banco de dados relacional.
-* **TypeORM**: (Se estiver usando) Para manipulação do banco de dados e relacionamentos.
+* **TypeORM**: Para manipulação do banco de dados e relacionamentos.
 
 ## Funcionalidades
 
